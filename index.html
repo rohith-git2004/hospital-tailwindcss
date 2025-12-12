@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CityCare Hospital</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" crossorigin="anonymous">
+</head>
+
+<body class="font-sans">
+
+  <!-- Header with Background Image -->
+  <header class="relative min-h-screen bg-top bg-no-repeat bg-cover bg-fixed flex flex-col"
+    style="background-image: url('./images/background_img.png');">
+
+    <!-- Navbar -->
+    <nav class="flex justify-between items-center px-6 md:px-8 py-4 bg-black/40 text-white flex-wrap">
+      <div class="flex items-center gap-3">
+        <img src="https://cdn-icons-png.flaticon.com/512/2966/2966327.png" alt="Hospital Logo" class="h-10">
+        <span class="text-xl md:text-2xl font-bold">CityCare Hospital</span>
+      </div>
+
+      <ul class="flex flex-wrap gap-4 md:gap-6 mt-4 md:mt-0 text-sm md:text-base">
+        <li><a href="#" class="hover:text-blue-400">Home</a></li>
+        <li><a href="#" class="hover:text-blue-400">Departments</a></li>
+        <li><a href="#" class="hover:text-blue-400">Doctors</a></li>
+        <li><a href="#" class="hover:text-blue-400">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Home -->
+    <div class="flex-1 flex flex-col items-center justify-center text-center text-white px-4">
+      <div class="flex flex-col items-center text-center space-y-2">
+        <h1 class="text-3xl md:text-6xl font-bold  text-white">
+          Your Health, Our Priority
+        </h1>
+        <p class="text-base md:text-lg max-w-2xl">
+          Providing trusted healthcare with expert doctors and modern facilities.
+        </p>
+        <button class="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-lg text-base md:text-lg font-semibold text-white">
+          Book Appointment
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Services -->
+  <section class="py-16 bg-gray-50 px-4">
+    <h2 class="text-3xl font-bold text-center mb-10">Our Services</h2>
+
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <!-- Service 1 -->
+      <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col transition-all duration-300 transform hover:-translate-y-2 hover:scale-105 hover:shadow-2xl">
+        <img src="https://media.istockphoto.com/id/1418999473/photo/doctors-comforting-disabled-elderly-patient.jpg?s=612x612&w=0&k=20&c=ggVR5D9U8IY7irIrgvfqSmlLwA7se4vc2fRSAjV2lSs="
+          class="rounded-lg mb-4 w-full h-48 object-cover">
+        <h3 class="text-xl font-bold mb-2">Cardiology</h3>
+        <p class="text-gray-600 flex-grow">Our expert cardiologists provide comprehensive heart checkups and
+          treatments with advanced technology.</p>
+        <button class="mt-4 bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600">Learn More</button>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col transition-all duration-300 transform hover:-translate-y-2 hover:scale-105 hover:shadow-2xl">
+        <img src="https://regalhospital.com/wp-content/uploads/2022/03/OPERATION-THEATRES.jpg"
+          class="rounded-lg mb-4 w-full h-48 object-cover">
+        <h3 class="text-xl font-bold mb-2">Surgery</h3>
+        <p class="text-gray-600 flex-grow">Equipped with modern operation theatres, our surgical team ensures safe
+          and effective medical procedures.</p>
+        <button class="mt-4 bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600">Learn More</button>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col transition-all duration-300 transform hover:-translate-y-2 hover:scale-105 hover:shadow-2xl">
+        <img src="https://www.indiancrestpeds.com/wp-content/uploads/2016/07/6-Ways-a-Westminster-Pediatrician-Can-Help-.jpg"
+          class="rounded-lg mb-4 w-full h-48 object-cover">
+        <h3 class="text-xl font-bold mb-2">Pediatrics</h3>
+        <p class="text-gray-600 flex-grow">Our pediatric specialists offer compassionate care for infants,
+          children, and adolescents.</p>
+        <button class="mt-4 bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600">Learn More</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Facilities -->
+  <section class="py-16 bg-gray-50 px-4">
+    <h2 class="text-3xl font-bold text-center mb-10">Our Facilities</h2>
+
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+      <!-- Facility 1 -->
+      <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col transition-all duration-300 transform hover:-translate-y-2 hover:scale-105 hover:shadow-2xl">
+        <img src="https://thumbs.dreamstime.com/b/hospital-building-modern-parking-lot-59693686.jpg"
+          class="rounded-lg mb-4 w-full h-48 object-cover">
+        <h3 class="text-xl font-bold mb-2">Modern Infrastructure</h3>
+        <p class="text-gray-600 flex-grow">State-of-the-art hospital infrastructure designed to provide comfort,
+          safety, and advanced medical support.</p>
+        <button class="mt-4 bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600">Explore</button>
+      </div>
+
+      <!-- Facility 2 -->
+      <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col transition-all duration-300 transform hover:-translate-y-2 hover:scale-105 hover:shadow-2xl">
+        <img src="https://t4.ftcdn.net/jpg/06/42/31/61/360_F_642316137_CTothSJzNfhMbqIG2RpZwsR2JuTbjrW3.jpg"
+          class="rounded-lg mb-4 w-full h-48 object-cover">
+        <h3 class="text-xl font-bold mb-2">Advanced Equipment</h3>
+        <p class="text-gray-600 flex-grow">Equipped with the latest diagnostic machines and surgical equipment for
+          accurate and effective treatments.</p>
+        <button class="mt-4 bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600">Explore</button>
+      </div>
+
+      <!-- Facility 3 -->
+      <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col transition-all duration-300 transform hover:-translate-y-2 hover:scale-105 hover:shadow-2xl">
+        <img
+          src="https://media.istockphoto.com/id/1282880747/photo/digitally-rendered-image-of-an-empty-hospital-intensive-care-unit.jpg?s=612x612&w=0&k=20&c=cPNnzfgfOvcVMxaj-gWzHnbVLvJT5G3LNIWTKXU7tXg="
+          class="rounded-lg mb-4 w-full h-48 object-cover">
+        <h3 class="text-xl font-bold mb-2">Comfortable Patient Rooms</h3>
+        <p class="text-gray-600 flex-grow">Spacious, hygienic, and well-equipped patient rooms to ensure a safe and
+          healing environment.</p>
+        <button class="mt-4 bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600">Explore</button>
+      </div>
+
+      <!-- Facility 4 -->
+      <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col transition-all duration-300 transform hover:-translate-y-2 hover:scale-105 hover:shadow-2xl">
+        <img src="https://www.goaid.in/wp-content/uploads/2024/01/ambulance-in-jagatpuri.webp"
+          class="rounded-lg mb-4 w-full h-48 object-cover">
+        <h3 class="text-xl font-bold mb-2">24×7 Emergency Service</h3>
+        <p class="text-gray-600 flex-grow">Round-the-clock emergency care with quick response, expert doctors, and
+          fully equipped ambulances.</p>
+        <button class="mt-4 bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600">Explore</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Doctors -->
+  <section class="py-16 px-4">
+    <h2 class="text-3xl font-bold text-center mb-10">Meet Our Doctors</h2>
+
+    <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+      <!-- Doctor 1 -->
+      <div class="bg-white shadow-md rounded-xl p-6 text-center transition-all duration-300 transform hover:-translate-y-2 hover:scale-105 hover:shadow-2xl">
+        <img src="https://www.shutterstock.com/image-photo/portrait-handsome-male-doctor-stethoscope-600nw-2480850611.jpg"
+          class="w-32 h-32 mx-auto rounded-full object-cover mb-4" />
+        <h3 class="text-xl font-semibold">Dr. John Smith</h3>
+        <p class="text-gray-500">Cardiologist</p>
+      </div>
+
+      <!-- Doctor 2 -->
+      <div class="bg-white shadow-md rounded-xl p-6 text-center transition-all duration-300 transform hover:-translate-y-2 hover:scale-105 hover:shadow-2xl">
+        <img src="https://media.istockphoto.com/id/1373258655/photo/happy-nurse-at-hospital.jpg?s=612x612&w=0&k=20&c=mt8_LDMnWZHxAVm64SjmqBqbsTnrmDI3DlCq-jv3afA="
+          class="w-32 h-32 mx-auto rounded-full object-cover mb-4" />
+        <h3 class="text-xl font-semibold">Dr. Emily Johnson</h3>
+        <p class="text-gray-500">Pediatrician</p>
+      </div>
+
+      <!-- Doctor 3 -->
+      <div class="bg-white shadow-md rounded-xl p-6 text-center transition-all duration-300 transform hover:-translate-y-2 hover:scale-105 hover:shadow-2xl">
+        <img
+          src="https://img.freepik.com/free-photo/portrait-smiling-young-man-doctor-with-stethoscope-standing-with-arms-folded_171337-15538.jpg?semt=ais_hybrid&w=740&q=80"
+          class="w-32 h-32 mx-auto rounded-full object-cover mb-4" />
+        <h3 class="text-xl font-semibold">Dr. Rajesh Kumar</h3>
+        <p class="text-gray-500">Surgeon</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="md:grid grid-cols-3 md:gap-9 bg-gray-700 text-white p-10">
+
+    <!-- About Hospital -->
+    <div>
+      <h4 class="font-bold text-lg">ABOUT CITYCARE HOSPITAL</h4>
+      <p class="text-justify mt-4 text-gray-300">
+        CityCare Hospital is committed to providing world-class healthcare with advanced
+        medical technology and a team of expert doctors. We focus on delivering compassionate
+        care and ensuring patient well-being with excellence and integrity.
+      </p>
+    </div>
+
+    <!-- Report Issues -->
+    <div class="md:ms-40 mt-8 md:mt-0">
+      <h4 class="font-bold text-lg">REPORT ISSUES</h4>
+      <p class="my-5 text-gray-300">
+        Found any problems on our website or with our services?  
+        Submit your issue and we will address it as quickly as possible.
+      </p>
+
+      <div class="flex">
+        <input type="text" placeholder="Describe your issue"
+          class="p-2 bg-white placeholder-gray-400 text-black w-full" />
+        <button class="p-2 bg-red-500 hover:bg-red-600 text-white font-bold">Send</button>
+      </div>
+    </div>
+
+    <!-- Social Media -->
+    <div class="md:ms-40 mt-8 md:mt-0">
+      <h4 class="font-bold text-lg">FOLLOW US</h4>
+
+      <div class="flex gap-5 text-white text-xl my-3">
+        <i class="fa-brands fa-whatsapp"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-linkedin"></i>
+      </div>
+      <p class="text-gray-300">Stay connected for updates</p>
+    </div>
+
+  </footer>
+</body>
+</html>
